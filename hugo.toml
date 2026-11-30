@@ -1,0 +1,22 @@
+baseURL = 'https://holmuk.dev/'
+locale = 'en-us'
+title = 'Engineering Labs'
+theme = 'PaperMod'
+
+[params]
+  defaultTheme = "auto"
+  ShowCodeCopyButtons = true
+  ShowToc = true
+
+[params.homeInfoParams]
+  Content = """
+Coming Soon
+"""
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/holmuk"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
