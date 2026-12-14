@@ -1,0 +1,7 @@
+{{- if .Store.Get "hasMermaid" }}
+  {{- /* Vendored from mermaid@12.4.1 on npm. */}}
+  {{- range slice "vendor/mermaid/mermaid.min.js" "js/diagrams.js" }}
+    {{- $script := resources.Get . | fingerprint }}
+    <script defer src="{{ $script.RelPermalink }}"></script>
+  {{- end }}
+{{- end }}
