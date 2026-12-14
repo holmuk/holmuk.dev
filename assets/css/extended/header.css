@@ -1,0 +1,29 @@
+.header-nav .menu {
+    margin-inline-start: auto;
+    column-gap: 4px;
+}
+
+.menu .theme-toggle,
+.menu .contact-link {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: var(--header-height);
+}
+
+.contact-link svg {
+    width: 21px;
+    height: 21px;
+}
+
+@media (max-width: 420px) {
+    .header-nav,
+    .logo,
+    .logo a {
+        column-gap: 4px;
+    }
+
+    .logo a {
+        font-size: min(5.2vw, 21px);
+    }
+}

@@ -1,0 +1,7 @@
+.logo-symbols {
+    fill: #169e96;
+}
+
+[data-theme="dark"] .logo-symbols {
+    fill: #39c5bb;
+}

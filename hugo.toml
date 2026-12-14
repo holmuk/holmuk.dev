@@ -1,21 +1,31 @@
 baseURL = 'https://holmuk.dev/'
 locale = 'en-us'
-title = 'Engineering Labs'
+title = 'holmuk.dev'
+copyright = '© 2026 [Pavel Grakhov](https://github.com/holmuk)'
 theme = 'PaperMod'
 
 [params]
   defaultTheme = "auto"
   ShowCodeCopyButtons = true
   ShowToc = true
+  disableSpecial1stPost = true
 
-[params.homeInfoParams]
-  Content = """
-Coming Soon
-"""
+[params.label]
+  iconSVG = '''
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 100 100" aria-hidden="true">
+  <path d="M21 19H10V81H21 M79 19H90V81H79" fill="none" stroke="currentColor" stroke-width="5.6"/>
+  <path class="logo-symbols" d="M22 33Q26 30 33 30C52 30 52 54 37 56V70H29V50C44 50 42 32 22 40Z M51 70V36Q51 24 63 24H68V31H63Q59 31 59 36V42C66 37 78 39 78 51V67Q78 78 67 78H62V71H66Q70 71 70 66V52C70 44 59 45 59 53V70Z"/>
+</svg>'''
 
 [[params.socialIcons]]
   name = "github"
+  title = "GitHub"
   url = "https://github.com/holmuk"
+
+[[params.socialIcons]]
+  name = "email"
+  title = "Email"
+  url = "mailto:altogetherx@gmail.com"
 
 [caches]
   [caches.images]
