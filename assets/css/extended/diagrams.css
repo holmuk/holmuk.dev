@@ -1,0 +1,17 @@
+.diagram-comparison {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: var(--gap);
+    margin-block: var(--content-gap);
+}
+
+.diagram-comparison figure {
+    margin: 0;
+    min-width: 0;
+}
+
+.diagram-comparison figure figcaption {
+    margin: 0 0 8px;
+    text-align: center;
+    font-weight: 600;
+}

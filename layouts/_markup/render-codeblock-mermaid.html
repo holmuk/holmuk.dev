@@ -1,4 +1,11 @@
 {{- .Page.Store.Set "hasMermaid" true -}}
+{{- with .Attributes.caption }}
+<figure>
+  <figcaption>{{ . }}</figcaption>
+{{- end }}
 <div class="mermaid-diagram" style="text-align: center">
   <pre style="text-align: left; overflow-x: auto">{{ .Inner }}</pre>
 </div>
+{{- with .Attributes.caption }}
+</figure>
+{{- end }}
